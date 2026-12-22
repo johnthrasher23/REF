@@ -1,6 +1,6 @@
 # Rogue Elf Faction (joinref.com)
 
-A small satirical static site for the Rogue Elf Faction, also known as the Eveists and the December 24th Group. Plain HTML and CSS. No framework, no build step, no JavaScript, no analytics, no cookies, no external requests.
+A small satirical static site for the Rogue Elf Faction, AKA the Eveists AKA the December 24th Group. Plain HTML and CSS. No framework, no build step, no JavaScript, no analytics, no cookies, no external requests.
 
 ## Files
 
