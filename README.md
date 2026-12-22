@@ -9,10 +9,12 @@ A small satirical static site for the Rogue Elf Faction, AKA the Eveists AKA the
 | `index.html` | Home: the mark, the motto, the manifesto |
 | `history.html` | Our history |
 | `enemies.html` | Our opponents (SCSQ, the Boxing Day Rebellion, and the Twelve Dayers) |
+| `evidence.html` | The evidence: outbound links to sleep research, NORAD, and Wikipedia on Christmas Eve traditions |
 | `join.html` | The pledge. The button is a `<details>` element and sends nothing anywhere |
 | `css/style.css` | All styling |
 | `logo.svg`, `favicon.svg` | Standalone copies of the mark (the home page also carries it inline) |
 | `logos/` | Standalone copies of the three rival marks (the enemies page carries them inline) |
+| `robots.txt`, `sitemap.xml` | Tell search engines the site may be crawled and list its five pages |
 | `CNAME` | Tells GitHub Pages the custom domain is `joinref.com` |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
