@@ -1,0 +1,472 @@
+/* Rogue Elf Faction. Plain CSS, no framework, no external requests. */
+
+:root {
+  --green: #1f5c3a;
+  --green-dark: #17452b;
+  --red: #c8102e;
+  --red-dark: #9c0c24;
+  --gold: #e8b923;
+  --cream: #fbf6e9;
+  --cream-deep: #f3ead2;
+  --ink: #23261f;
+  --display: "Bodoni 72", "Bodoni MT", Didot, "Playfair Display", "Iowan Old Style",
+    "Palatino Linotype", Palatino, Georgia, serif;
+  --body: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+a {
+  color: var(--green);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  color: var(--red);
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--gold);
+  color: var(--ink);
+  padding: 0.5rem 1rem;
+  z-index: 10;
+}
+
+.skip:focus {
+  left: 0;
+}
+
+/* Header */
+
+.site-header {
+  background: var(--green);
+  border-bottom: 4px solid var(--gold);
+}
+
+.site-header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--cream);
+  text-decoration: none;
+  font-family: var(--display);
+  font-size: 1.2rem;
+  letter-spacing: 0.02em;
+}
+
+.brand:hover {
+  color: var(--gold);
+}
+
+.brand svg {
+  width: 4.25rem;
+  height: auto;
+  background: var(--cream);
+  padding: 0.3rem 0.4rem;
+  border-radius: 3px;
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-nav a {
+  color: var(--cream);
+  text-decoration: none;
+  font-size: 1rem;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+
+/* Layout */
+
+.wrap {
+  width: 100%;
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+main {
+  padding: 2.5rem 0 3.5rem;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--display);
+  color: var(--green);
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 7vw, 3.4rem);
+  margin: 0 0 0.5rem;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 4.5vw, 2rem);
+  margin: 2.75rem 0 0.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--gold);
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin: 2rem 0 0.5rem;
+}
+
+p {
+  margin: 0 0 1.15rem;
+}
+
+.lede {
+  font-size: 1.3rem;
+  line-height: 1.5;
+  color: var(--green-dark);
+}
+
+/* Hero */
+
+.hero {
+  text-align: center;
+  padding-bottom: 1.5rem;
+}
+
+.seal {
+  display: block;
+  width: min(22rem, 82%);
+  height: auto;
+  margin: 0 auto 1.25rem;
+}
+
+.aka {
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.motto {
+  font-family: var(--display);
+  font-size: clamp(1.5rem, 5vw, 2.1rem);
+  color: var(--red);
+  margin: 0;
+}
+
+.motto::before,
+.motto::after {
+  content: "";
+  display: inline-block;
+  width: 2.5rem;
+  height: 2px;
+  background: var(--gold);
+  vertical-align: middle;
+  margin: 0 0.9rem;
+}
+
+/* Components */
+
+.demands,
+.pledge {
+  padding-left: 1.4rem;
+}
+
+.demands li,
+.pledge li {
+  margin-bottom: 0.5rem;
+  padding-left: 0.3rem;
+}
+
+.demands li::marker,
+.pledge li::marker {
+  color: var(--red);
+  font-family: var(--display);
+  font-weight: 700;
+}
+
+.quote {
+  margin: 1.75rem 0;
+  padding: 1rem 1.25rem;
+  background: var(--cream-deep);
+  border-left: 5px solid var(--gold);
+  font-family: var(--display);
+  font-size: 1.3rem;
+  line-height: 1.4;
+  color: var(--green-dark);
+}
+
+.quote p {
+  margin: 0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1rem;
+  margin-top: 2.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.cards a {
+  display: block;
+  height: 100%;
+  padding: 1rem 1.1rem;
+  background: var(--cream-deep);
+  border-top: 4px solid var(--green);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.cards a:hover {
+  border-top-color: var(--red);
+}
+
+.cards strong {
+  display: block;
+  font-family: var(--display);
+  font-size: 1.25rem;
+  color: var(--green);
+  margin-bottom: 0.25rem;
+}
+
+.dossier {
+  margin: 1.25rem 0 1.5rem;
+  padding: 0.9rem 1.1rem;
+  background: var(--cream-deep);
+  border-left: 5px solid var(--green);
+  font-size: 1rem;
+}
+
+.dossier.grave {
+  border-left-color: var(--red);
+}
+
+.dossier dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.3rem 1rem;
+  margin: 0;
+}
+
+.dossier dt {
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+.dossier dd {
+  margin: 0;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  margin: 1rem 0 1.5rem;
+}
+
+caption {
+  text-align: left;
+  font-style: italic;
+  padding-bottom: 0.5rem;
+}
+
+th,
+td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--gold);
+}
+
+thead th {
+  background: var(--green);
+  color: var(--cream);
+  font-family: var(--display);
+  font-weight: 700;
+  border-bottom: 0;
+}
+
+/* Join */
+
+.pledge-box {
+  margin: 1.5rem 0;
+  padding: 1.5rem 1.5rem 1rem;
+  background: #fffdf6;
+  border: 2px solid var(--green);
+  outline: 1px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.pledge-box > p:first-child {
+  font-style: italic;
+}
+
+details.join {
+  margin: 2rem 0 1.5rem;
+  text-align: center;
+}
+
+details.join summary {
+  display: inline-block;
+  cursor: pointer;
+  list-style: none;
+  background: var(--red);
+  color: #fff;
+  font-family: var(--display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 0.8rem 2rem;
+  border-radius: 4px;
+  box-shadow: 0 3px 0 var(--red-dark);
+  user-select: none;
+}
+
+details.join summary::-webkit-details-marker {
+  display: none;
+}
+
+details.join summary:hover {
+  background: var(--red-dark);
+}
+
+details.join[open] summary {
+  background: var(--green);
+  box-shadow: 0 3px 0 var(--green-dark);
+}
+
+.thanks {
+  margin-top: 1.5rem;
+  padding: 1.25rem 1.5rem 0.5rem;
+  text-align: left;
+  background: var(--cream-deep);
+  border-top: 4px solid var(--gold);
+}
+
+.thanks h2 {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.fineprint {
+  font-size: 0.95rem;
+  font-style: italic;
+  color: #4d5147;
+}
+
+/* Footer */
+
+.site-footer {
+  background: var(--green);
+  color: var(--cream);
+  border-top: 4px solid var(--gold);
+  padding: 1.5rem 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.site-footer p {
+  margin: 0 0 0.4rem;
+}
+
+.site-footer p:last-child {
+  margin-bottom: 0;
+}
+
+.site-footer a {
+  color: var(--gold);
+}
+
+@media (max-width: 34rem) {
+  body {
+    font-size: 1.05rem;
+  }
+
+  .site-header .wrap {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .site-nav ul {
+    justify-content: center;
+  }
+
+  .motto::before,
+  .motto::after {
+    width: 1.25rem;
+    margin: 0 0.5rem;
+  }
+
+  .dossier dl {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .dossier dd {
+    margin-bottom: 0.5rem;
+  }
+}
+
+@media print {
+  .site-header,
+  .site-footer {
+    background: none;
+    color: var(--ink);
+  }
+}
