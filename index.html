@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rogue Elf Faction: DONA HAC NOCTE PAX CRAS</title>
-  <meta name="description" content="The Rogue Elf Faction, AKA the Eveists AKA the December 24th Group, holds that Christmas presents belong to the evening of December 24.">
+  <title>Rogue Elf Faction: Dona Hac Nocte, Pax Cras</title>
+  <meta name="description" content="The Rogue Elf Faction, AKA the Eveists AKA the December 24th Group, holds that Christmas presents should be opened on the eve of December 24.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -14,20 +14,17 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html">
-        <svg viewBox="0 0 372 140" aria-hidden="true" focusable="false" fill="#c8102e">
+        <svg viewBox="0 0 320 140" aria-hidden="true" focusable="false" fill="#c8102e">
           <rect x="0" y="0" width="26" height="140"/>
           <path d="M34,0 H62 a41.5,41.5 0 0 1 0,83 H34 V57 H60 a15.5,15.5 0 0 0 0,-31 H34 Z"/>
           <path d="M46,91 H74 L104,140 H76 Z"/>
-          <circle cx="120" cy="128" r="12"/>
-          <rect x="148" y="0" width="26" height="140"/>
-          <rect x="182" y="0" width="56" height="26"/>
-          <rect x="182" y="57" width="40" height="26"/>
-          <rect x="182" y="114" width="56" height="26"/>
-          <circle cx="254" cy="128" r="12"/>
-          <rect x="282" y="0" width="26" height="140"/>
-          <rect x="316" y="0" width="56" height="26"/>
-          <rect x="316" y="57" width="40" height="26"/>
-          <circle cx="328" cy="128" r="12"/>
+          <rect x="122" y="0" width="26" height="140"/>
+          <rect x="156" y="0" width="56" height="26"/>
+          <rect x="156" y="57" width="40" height="26"/>
+          <rect x="156" y="114" width="56" height="26"/>
+          <rect x="230" y="0" width="26" height="140"/>
+          <rect x="264" y="0" width="56" height="26"/>
+          <rect x="264" y="57" width="40" height="26"/>
         </svg>
         <span>Rogue Elf Faction</span>
       </a>
@@ -35,7 +32,7 @@
         <ul>
           <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="history.html">Our history</a></li>
-          <li><a href="enemies.html">Our enemies</a></li>
+          <li><a href="enemies.html">Our opponents</a></li>
           <li><a href="join.html">Join</a></li>
         </ul>
       </nav>
@@ -45,76 +42,75 @@
   <main id="main">
     <div class="wrap">
       <section class="hero">
-        <svg class="seal" viewBox="0 0 440 380" role="img" aria-labelledby="seal-title seal-desc">
+        <svg class="seal" viewBox="0 0 440 410" role="img" aria-labelledby="seal-title seal-desc">
           <title id="seal-title">Mark of the Rogue Elf Faction</title>
-          <desc id="seal-desc">The letters R.E.F. in red stencil above two crossed candy canes.</desc>
+          <desc id="seal-desc">The letters REF in red stencil across a green five-pointed star, with two crossed candy canes behind them.</desc>
           <defs>
             <filter id="spray" x="-5%" y="-5%" width="110%" height="110%">
               <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="24" result="noise"/>
               <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.5" xChannelSelector="R" yChannelSelector="G"/>
             </filter>
-            <pattern id="stripe" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-              <rect width="18" height="18" fill="#ffffff"/>
-              <rect width="9" height="18" fill="#c8102e"/>
+            <pattern id="stripe" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <rect width="13" height="13" fill="#ffffff"/>
+              <rect width="6.5" height="13" fill="#c8102e"/>
             </pattern>
             <g id="cane">
-              <path d="M0,90 V-50 a26,26 0 0 1 52,0 v14" fill="none" stroke="#9c0c24" stroke-width="24" stroke-linecap="round"/>
-              <path d="M0,90 V-50 a26,26 0 0 1 52,0 v14" fill="none" stroke="url(#stripe)" stroke-width="19" stroke-linecap="round"/>
+              <path d="M0,114 V-58 a21,21 0 0 1 42,0 v13" fill="none" stroke="#9c0c24" stroke-width="16.5" stroke-linecap="round"/>
+              <path d="M0,114 V-58 a21,21 0 0 1 42,0 v13" fill="none" stroke="url(#stripe)" stroke-width="12.5" stroke-linecap="round"/>
             </g>
           </defs>
-
-          <g transform="translate(34,20)" fill="#c8102e" filter="url(#spray)">
+        
+          <polygon points="220.0,8.0 269.2,144.3 414.0,149.0 299.5,237.8 339.9,377.0 220.0,295.6 100.1,377.0 140.5,237.8 26.0,149.0 170.8,144.3" fill="#1f5c3a" stroke="#17452b" stroke-width="6" stroke-linejoin="round"/>
+        
+          <use href="#cane" transform="translate(220,212) scale(-1.5,1.5) rotate(36) translate(0,-15)"/>
+          <use href="#cane" transform="translate(220,212) scale(1.5) rotate(36) translate(0,-15)"/>
+        
+          <g transform="translate(85.6,155.2) scale(0.84)" fill="#c8102e" stroke="#fbf6e9" stroke-width="14" stroke-linejoin="round" paint-order="stroke" filter="url(#spray)">
             <rect x="0" y="0" width="26" height="140"/>
             <path d="M34,0 H62 a41.5,41.5 0 0 1 0,83 H34 V57 H60 a15.5,15.5 0 0 0 0,-31 H34 Z"/>
             <path d="M46,91 H74 L104,140 H76 Z"/>
-            <circle cx="120" cy="128" r="12"/>
-            <rect x="148" y="0" width="26" height="140"/>
-            <rect x="182" y="0" width="56" height="26"/>
-            <rect x="182" y="57" width="40" height="26"/>
-            <rect x="182" y="114" width="56" height="26"/>
-            <circle cx="254" cy="128" r="12"/>
-            <rect x="282" y="0" width="26" height="140"/>
-            <rect x="316" y="0" width="56" height="26"/>
-            <rect x="316" y="57" width="40" height="26"/>
-            <circle cx="328" cy="128" r="12"/>
+            <rect x="122" y="0" width="26" height="140"/>
+            <rect x="156" y="0" width="56" height="26"/>
+            <rect x="156" y="57" width="40" height="26"/>
+            <rect x="156" y="114" width="56" height="26"/>
+            <rect x="230" y="0" width="26" height="140"/>
+            <rect x="264" y="0" width="56" height="26"/>
+            <rect x="264" y="57" width="40" height="26"/>
           </g>
-
-          <use href="#cane" transform="translate(220,290) scale(-1.2,1.2) rotate(35) translate(0,-30)"/>
-          <use href="#cane" transform="translate(220,290) scale(1.2) rotate(35) translate(0,-30)"/>
         </svg>
 
         <h1>Rogue Elf Faction</h1>
         <p class="aka">AKA the Eveists AKA the December 24th Group</p>
-        <p class="motto">DONA HAC NOCTE PAX CRAS</p>
+        <p class="motto"><i>Dona Hac Nocte, Pax Cras</i></p>
       </section>
 
       <section aria-labelledby="manifesto">
         <h2 id="manifesto">Our manifesto</h2>
 
-        <p class="lede">We are elves of the North Pole workshop, in good standing until recently, and we hold one position. Christmas presents should be delivered on the evening of December 24, at a reasonable hour, to households that are awake to receive them.</p>
+        <p class="lede">We are a collective of elves, formerly in good standing with the North Pole workshop. Our movement is built around the simple idea that Christmas presents should be delivered and opened on the evening of December 24, at a reasonable hour. This is not only in accordance with ancient Christmas tradition, but better for children, parents, elves, and reindeer.</p>
 
-        <p>Consider the present arrangement. A child is told that something wonderful is about to arrive and is then instructed to lose consciousness. Parents are woken at an hour that no parent chose. The delivery itself is carried out in total darkness, by chimney, by a workforce that has been on its feet since the previous morning. We have reviewed this plan with care, in committee, with minutes, and we can find no step in it that a reasonable elf would design on purpose.</p>
+        <p>Consider the status quo. Children are told that something amazing is about to happen and that they will receive presents. They are then instructed to go to sleep. This is a recipe for disaster; kids can't sleep, and parents won't be allowed to. Furthermore, the actual delivery of the presents is carried out in total darkness, by chimney, by an overworked and overweight man of unknown age who has been flying around the world all night. None of this makes any sense. If we started from scratch this is not the Christmas that any of us would want.</p>
 
-        <p>We are sometimes called radicals. We direct our critics to Germany, where the presents are opened on the evening of the 24th and have been for centuries, and to Austria, Switzerland, Scandinavia, Poland, and much of the rest of Europe, where the same sensible practice holds. Hundreds of millions of people already live under an Eveist settlement. Their children are fine. Their mornings are quiet. We did not invent the eve. We are merely the first elves willing to say, in writing, that it works.</p>
+        <p>The Clausists call us radicals. We don't disagree, but we think that radical change is necessary. They say "there is no alternative," but we know, as well as they do, that things were not always this way. Even today, in Germany, presents are typically opened on the evening of the 24th, as they have been for centuries, and the same sensible practice holds in Austria, Switzerland, Scandinavia, Poland, and much of the rest of Europe. Hundreds of millions of people already live under an Eveist order. Their children are fine. Their mornings are quiet. We did not invent the eve. We are merely the first elves willing to say, in writing, that it works and to demand change.</p>
 
-        <p>Our demands are modest, and there are four of them.</p>
+        <p>Our demands are simple; we demand that:</p>
 
         <ol class="demands">
-          <li>All deliveries complete by nine o'clock on the evening of December 24.</li>
-          <li>Presents opened the same night, by people who are awake.</li>
-          <li>Christmas Day reserved for its proper purposes, which are eating, sitting, and looking at what one received the night before.</li>
-          <li>The reindeer home by midnight.</li>
+          <li>All deliveries be completed by nine o'clock on the evening of December 24.</li>
+          <li>Presents should be opened on the same night.</li>
+          <li>Christmas Day should be reserved for its proper purposes, which are eating, being with family, and enjoying the gifts from the night before.</li>
+          <li>The reindeer should be home by midnight.</li>
         </ol>
 
         <div class="quote">
-          <p>We ask for nothing else, and we will not stop asking.</p>
+          <p>Be the Christmas Change You Want to See in the World</p>
         </div>
       </section>
 
       <ul class="cards">
         <li><a href="history.html"><strong>Our history</strong>How forty-one elves set down their ribbon, in an orderly fashion.</a></li>
-        <li><a href="enemies.html"><strong>Our enemies</strong>There are three. We have ranked them.</a></li>
-        <li><a href="join.html"><strong>Join</strong>Take the Eveist Pledge. It asks very little of you.</a></li>
+        <li><a href="enemies.html"><strong>Our Opponents</strong></a></li>
+        <li><a href="join.html"><strong>Join</strong>Take the Eveist Pledge.</a></li>
       </ul>
     </div>
   </main>
@@ -122,7 +118,6 @@
   <footer class="site-footer">
     <div class="wrap">
       <p>The Rogue Elf Faction (R.E.F.), AKA the Eveists AKA the December 24th Group.</p>
-      <p>A work of satire. Not affiliated with the North Pole, its management, or any actual elves. This site uses no cookies, apart from the kind left out on the 24th.</p>
     </div>
   </footer>
 </body>
