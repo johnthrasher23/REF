@@ -8,7 +8,7 @@ A small satirical static site for the Rogue Elf Faction, AKA the Eveists AKA the
 | --- | --- |
 | `index.html` | Home: the mark, the motto, the manifesto |
 | `history.html` | Our history |
-| `enemies.html` | Our enemies (SCSQ and the Boxing Day Rebellion) |
+| `enemies.html` | Our enemies (SCSQ, the Boxing Day Rebellion, and the Twelve Dayers) |
 | `join.html` | The pledge. The button is a `<details>` element and sends nothing anywhere |
 | `css/style.css` | All styling |
 | `logo.svg`, `favicon.svg` | Standalone copies of the mark (the home page also carries it inline) |
