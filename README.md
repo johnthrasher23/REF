@@ -12,6 +12,7 @@ A small satirical static site for the Rogue Elf Faction, AKA the Eveists AKA the
 | `join.html` | The pledge. The button is a `<details>` element and sends nothing anywhere |
 | `css/style.css` | All styling |
 | `logo.svg`, `favicon.svg` | Standalone copies of the mark (the home page also carries it inline) |
+| `logos/` | Standalone copies of the three rival marks (the enemies page carries them inline) |
 | `CNAME` | Tells GitHub Pages the custom domain is `joinref.com` |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
