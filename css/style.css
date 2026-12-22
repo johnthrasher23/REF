@@ -248,6 +248,23 @@ p {
   margin: 0;
 }
 
+.stamp {
+  margin: 1.6rem 0 0;
+}
+
+.stamp span {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: 3px solid var(--red);
+  color: var(--red);
+  font-family: var(--display);
+  font-size: clamp(0.95rem, 3.6vw, 1.2rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transform: rotate(-1.5deg);
+}
+
 .placards {
   display: flex;
   flex-wrap: wrap;
